@@ -1,0 +1,22 @@
+{
+  "title": "Berth",
+  "profileName": "Profile name",
+  "empty": "No profiles yet",
+  "saveWorkspace": "Save workspace",
+  "saveDesk": "Save desk",
+  "checking": "Checking…",
+  "saving": "Saving…",
+  "restoring": "Restoring…",
+  "restore": "Restore",
+  "openMissing": "Open missing windows",
+  "replace": "Replace %1?",
+  "needName": "Enter profile name",
+  "confirmReplace": "Replace",
+  "cancel": "Cancel",
+  "rename": "Rename",
+  "renaming": "Renaming…",
+  "delete": "Delete %1?",
+  "confirmDelete": "Delete",
+  "deleting": "Deleting…",
+  "profiles": { "one": "%1 profile", "other": "%1 profiles" }
+}

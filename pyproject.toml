@@ -1,0 +1,18 @@
+[project]
+name = "berth"
+version = "0.1.0"
+description = "Record and restore one Hyprland workspace on Omarchy"
+requires-python = ">=3.13"
+dependencies = [
+    "jeepney==0.9.0",
+]
+
+[project.scripts]
+berth = "berth.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = ["pytest"]

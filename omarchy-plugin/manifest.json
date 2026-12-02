@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "berth",
+  "name": "Berth",
+  "version": "0.1.0",
+  "description": "Save and restore a workspace or a desk",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Berth",
+    "description": "Save and restore a workspace or a desk",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
